@@ -15,6 +15,7 @@ import { useKoleksi } from './hooks/useKoleksi.js'
 import Layout from './components/Layout.jsx'
 import KartuKoleksi from './components/KartuKoleksi.jsx'
 import Pencarian from './components/Pencarian.jsx'
+import Ringkas from './pages/Ringkas.jsx'
 
 
 function Beranda() {
@@ -510,6 +511,11 @@ export default function App() {
           <Route
             path="/tentang"
             element={<Tentang />}
+          />
+
+          <Route
+            path="/ringkas"
+            element={<Ringkas />}
           />
 
           <Route

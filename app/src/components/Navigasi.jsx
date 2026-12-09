@@ -8,6 +8,7 @@ export default function Navigasi() {
       <NavLink to="/tambah">Tambah Inventaris</NavLink>
       <NavLink to="/statistik">Statistik</NavLink>
       <NavLink to="/tentang">Tentang</NavLink>
+      <NavLink to="/ringkas">Ringkas AI</NavLink>
     </nav>
   )
 }
