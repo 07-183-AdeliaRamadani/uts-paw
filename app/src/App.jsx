@@ -112,9 +112,13 @@ function DetailKoleksi() {
     (dataItem) => String(dataItem.id) === String(id),
   )
 
-  function handleHapus() {
-    hapusKoleksi(id)
-    navigate('/koleksi')
+  async function handleHapus() {
+    try {
+      await hapusKoleksi(id)
+      navigate('/koleksi')
+    } catch (err) {
+      window.alert(err.message)
+    }
   }
 
   if (loading) {
@@ -184,7 +188,7 @@ function TambahKoleksi() {
   const [kondisi, setKondisi] = useState('')
   const [error, setError] = useState('')
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault()
 
     if (!judul.trim()) {
@@ -202,7 +206,7 @@ function TambahKoleksi() {
     }
 
     try {
-      tambahKoleksi(dataBaru)
+      await tambahKoleksi(dataBaru)
       navigate('/koleksi')
     } catch {
       setError(
